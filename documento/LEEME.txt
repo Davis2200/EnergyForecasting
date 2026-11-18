@@ -1,0 +1,13 @@
+DOCUMENTO DEL PROYECTO - Pronostico de energia horaria de la turbina MV02
+Analisis de Series de Tiempo, ESCOM-IPN
+
+ProyectoFase1_4.ipynb                 Notebook con las fases 1 a 4 ya ejecutado (graficas,
+                                      tablas y conclusiones de cada fase).
+Referencias_IEEE_ProyectoFase1_4.pdf  Referencias en formato IEEE y en que fase se usa cada una.
+ProyectoFinalAnalisisSeriesTiempo.pdf Lineamientos del proyecto (profesora).
+Rubrica.xlsx                          Rubrica de evaluacion.
+requirements.txt                      Librerias y versiones usadas en el notebook.
+
+El notebook se puede leer con todas sus salidas sin ejecutarlo. Para volver a correrlo
+se necesita el dataset "Copia de MV01-MV25_2019.txt" (293 MB, no se incluye por tamano)
+en una carpeta data/ al lado de esta carpeta.
